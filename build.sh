@@ -2,6 +2,9 @@
 
 set -ex
 
+# Clean up core dumps
+rm -v qemu_out_*.core || true
+
 filename=$(basename -- "$1")
 extension="${filename##*.}"
 
